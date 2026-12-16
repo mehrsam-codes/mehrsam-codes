@@ -50,10 +50,7 @@ My journey revolves around three core areas:
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
 ### ⚙️ Backend
-<img src="https://skillicons.dev/icons?i=php,laravel,fastapi,mysql,sqlite" />
-
-### 🎨 Frontend
-<img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,bootstrap,tailwind" />
+<img src="https://skillicons.dev/icons?i=php,laravel,fastapi,mysql,kubernetes,docker,kafka" />
 
 ### 🧰 Tools
 <img src="https://skillicons.dev/icons?i=git,github,figma,wordpress,vscode,linux" />
