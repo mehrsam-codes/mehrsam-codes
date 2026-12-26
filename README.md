@@ -221,7 +221,9 @@ The principles behind my development process:
 - **Open Source:** Learning, sharing, and contributing.
 
 ---
+## Feature Languages
 
+<img src="https://skillicons.dev/icons?i=go" alt="Go" />
 ## 09. GitHub Statistics
 
 <div align="center">
